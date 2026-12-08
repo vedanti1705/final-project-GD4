@@ -1,0 +1,43 @@
+MULTI-AGENT CODING ASSISTANT - GEMINI FREE TIER
+================================================
+
+1) Get a Gemini API key:
+   https://aistudio.google.com/app/apikey
+
+2) In this project folder, make a COPY of:
+   .env.example
+
+   Rename the copy to:
+   .env
+
+3) Open .env in Notepad and replace:
+   GEMINI_API_KEY=your_gemini_api_key_here
+
+   with your real key, for example:
+   GEMINI_API_KEY=AIza...
+
+   Do not add quotes and do not share your key.
+
+4) Double-click:
+   start_windows.bat
+
+5) Wait for the backend and frontend terminal windows to start.
+   Then open:
+   http://localhost:5173
+
+6) First test prompt:
+   Build a simple to-do list web application with add, edit, complete and delete tasks. Keep it small and runnable.
+
+HEALTH CHECK
+------------
+Open:
+http://localhost:8000/health
+
+Correct result:
+{"status":"ok","missing_keys":[]}
+
+If you see GEMINI_API_KEY in missing_keys, check that .env is in the SAME folder as api.py.
+
+IMPORTANT
+---------
+Gemini free tier has request/token rate limits. If you see a 429 error, wait a little and retry with a smaller prompt.
